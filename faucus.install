@@ -1,0 +1,9 @@
+post_install() {
+  modprobe uinput 2>/dev/null || true
+  echo ">> FAUCUS installed. Open it from your app menu or run: faucus"
+  echo ">> Emergency exit while locked: hold Left Ctrl + Left Alt + Esc for 10 seconds."
+}
+
+post_upgrade() {
+  post_install
+}

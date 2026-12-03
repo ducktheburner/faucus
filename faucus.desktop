@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FAUCUS
+Comment=Lock keyboard and mouse for a set time
+Exec=faucus
+Icon=faucus
+Terminal=false
+Categories=Utility;
+StartupWMClass=Faucus
